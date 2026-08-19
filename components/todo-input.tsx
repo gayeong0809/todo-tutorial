@@ -46,7 +46,7 @@ export function TodoInput({ onAdd }: TodoInputProps) {
 
   return (
     <form onSubmit={handleSubmit}>
-      <Card>
+      <Card className="shadow-sm">
         <CardHeader>
           <CardTitle>할 일 추가</CardTitle>
         </CardHeader>

@@ -36,7 +36,7 @@ export function TodoList() {
   const visibleTodos = sortTodos(filteredTodos, sortBy);
 
   return (
-    <div className="flex flex-col gap-4">
+    <div className="flex flex-col gap-5">
       <TodoInput onAdd={addTodo} />
 
       <TodoSearch value={query} onChange={setQuery} />
@@ -49,11 +49,11 @@ export function TodoList() {
       <TodoCategoryFilter value={categoryFilter} onChange={setCategoryFilter} />
 
       {loaded && visibleTodos.length === 0 ? (
-        <p className="py-6 text-center text-sm text-muted-foreground">
+        <p className="rounded-xl bg-card py-6 text-center text-sm text-muted-foreground shadow-sm ring-1 ring-black/5 dark:ring-white/10">
           아직 할 일이 없습니다. 위에 입력해 추가해보세요.
         </p>
       ) : (
-        <ul className="flex flex-col gap-2">
+        <ul className="flex flex-col gap-2.5">
           {visibleTodos.map((todo) => (
             <TodoItem
               key={todo.id}

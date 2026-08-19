@@ -33,7 +33,7 @@ export const PRIORITIES: PriorityMeta[] = [
     value: "medium",
     label: "보통",
     badgeClass:
-      "border-amber-500/30 bg-amber-500/10 text-amber-600 dark:text-amber-500",
+      "border-orange-500/30 bg-orange-500/10 text-orange-600 dark:text-orange-400",
   },
   {
     value: "low",
@@ -67,13 +67,13 @@ export const CATEGORIES: CategoryMeta[] = [
     value: "personal",
     label: "개인",
     badgeClass:
-      "border-emerald-500/30 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400",
+      "border-green-500/30 bg-green-500/10 text-green-600 dark:text-green-400",
   },
   {
     value: "shopping",
     label: "쇼핑",
     badgeClass:
-      "border-violet-500/30 bg-violet-500/10 text-violet-600 dark:text-violet-400",
+      "border-purple-500/30 bg-purple-500/10 text-purple-600 dark:text-purple-400",
   },
 ];
 
