@@ -2,7 +2,7 @@ import { CheckSquareIcon } from "@phosphor-icons/react/ssr"
 import { TodoList } from "@/components/todo-list"
 
 export default function Page() {
-  const title = "오늘의 할 일"
+  const title = "오늘 할 일, 하나씩 해봐요"
 
   return (
     <div className="flex min-h-svh justify-center bg-background p-6">
